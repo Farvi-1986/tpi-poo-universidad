@@ -1,0 +1,5 @@
+LS,Licenciatura en Sistemas,1,com.untdf.universidad.model.condicion.impl.CondicionInscripcionD
+TUP,Tecnicatura Universitaria en Programación,0,com.untdf.universidad.model.condicion.impl.CondicionInscripcionB
+AUS,Analista Universitario de Sistemas,1,com.untdf.universidad.model.condicion.impl.CondicionInscripcionA
+INF,Ingeniería en Informática,2,com.untdf.universidad.model.condicion.impl.CondicionInscripcionC
+TCD,Tecnicatura Universitaria en Ciencia de Datos,1,com.untdf.universidad.model.condicion.impl.CondicionInscripcionE

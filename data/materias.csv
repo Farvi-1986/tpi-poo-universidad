@@ -1,0 +1,56 @@
+LS,IP,Introducción a la Programación,1,1,false,,true
+LS,AL1,Álgebra I,1,1,false,,true
+LS,SYS1,Sistemas y Organizaciones,1,1,false,,true
+LS,POO,Programación Orientada a Objetos,1,2,false,IP,true
+LS,BD1,Bases de Datos I,1,2,false,IP,true
+LS,AN1,Análisis Matemático I,1,2,false,AL1,true
+LS,POO2,Programación Orientada a Objetos II,2,1,false,POO,false
+LS,BD2,Bases de Datos II,2,1,false,BD1,true
+LS,DS,Diseño de Sistemas,2,2,false,BD2,false
+LS,IA,Introducción a la Inteligencia Artificial (Opt),2,2,true,,true
+LS,UX,Diseño de Interfaces y UX (Opt),2,2,true,,false
+LS,PP,Proyecto Profesional,3,2,false,DS,false
+TUP,IPT,Introducción a la Programación (TUP),1,1,false,,true
+TUP,MATT,Matemática Aplicada (TUP),1,1,false,,false
+TUP,POOT,Programación Orientada a Objetos (TUP),1,2,false,IPT,false
+TUP,BDT,Bases de Datos (TUP),1,2,false,IPT,true
+TUP,LABT,Laboratorio de Programación Avanzada,2,1,false,POOT,false
+TUP,WEBT,Desarrollo Web,2,1,false,BDT,true
+AUS,P1,Programación I,1,1,false,,false
+AUS,MD,Matemática Discreta,1,1,false,,true
+AUS,P2,Programación II,1,2,false,P1,true
+AUS,ARQ,Arquitectura de Computadoras,1,2,false,,false
+AUS,BDA,Bases de Datos,2,1,false,P2,false
+AUS,SO,Sistemas Operativos,2,1,false,ARQ,false
+AUS,IS,Ingeniería de Software,2,2,false,BDA,false
+AUS,RED,Redes,2,2,false,SO,false
+AUS,PF,Proyecto Final,3,1,false,IS,false
+AUS,MOV,Desarrollo Móvil (Opt),3,1,true,P2,false
+AUS,SEG,Seguridad Informática (Opt),3,1,true,RED,false
+INF,ALG,Algoritmos y Estructuras de Datos,1,1,false,,true
+INF,CAL1,Cálculo I,1,1,false,,true
+INF,PAR,Paradigmas de Programación,1,2,false,ALG,false
+INF,CAL2,Cálculo II,1,2,false,CAL1,false
+INF,DDS,Diseño de Software,2,1,false,PAR,true
+INF,PROB,Probabilidad y Estadística,2,1,false,CAL2,false
+INF,GDD,Gestión de Datos,2,2,false,DDS,true
+INF,SOP,Sistemas Operativos (INF),2,2,false,PAR,false
+INF,ADS,Arquitectura de Software,3,1,false,GDD,false
+INF,IAI,Inteligencia Artificial (Opt),3,1,true,PROB,false
+INF,TAC,Teoría de la Computación,3,2,false,PROB,false
+INF,RDS,Redes de Datos,3,2,false,SOP,false
+INF,NUB,Computación en la Nube (Opt),4,1,true,SOP,false
+INF,VIS,Visión por Computadora (Opt),4,1,true,IAI,false
+INF,PIN,Proyecto Integrador,4,2,false,ADS,false
+INF,SDI,Sistemas Distribuidos,5,1,false,RDS,false
+INF,SEGI,Seguridad de la Información,5,1,false,RDS,false
+INF,TFI,Trabajo Final,5,2,false,PIN,false
+TCD,PYD,Programación para Datos,1,1,false,,false
+TCD,EST1,Estadística I,1,1,false,,true
+TCD,BDD,Bases de Datos para Analítica,1,2,false,PYD,false
+TCD,EST2,Estadística II,1,2,false,EST1,false
+TCD,ML,Aprendizaje Automático,2,1,false,BDD,false
+TCD,VDD,Visualización de Datos,2,2,false,BDD,true
+TCD,BIG,Big Data (Opt),2,2,true,BDD,true
+TCD,NLP,Procesamiento de Lenguaje Natural (Opt),2,2,true,ML,false
+TCD,PFD,Práctica Profesional en Datos,3,1,false,ML,false
