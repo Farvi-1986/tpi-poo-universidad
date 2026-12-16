@@ -87,3 +87,7 @@ src/main/java/com/untdf/universidad/
 data/                                      base de datos en CSV
 docs/                                      diagrama de clases (PNG y PDF)
 ```
+
+## Autor
+
+Fabrizio Verdu ([@Farvi-1986](https://github.com/Farvi-1986)), estudiante de Sistemas en la UNTDF.
